@@ -1,0 +1,114 @@
+.products {
+
+    &__filter {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        gap: 10px;
+        
+        @media (max-width: 992px) {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            h1 {
+                grid-column: span 2;
+            }
+            
+        }
+        @media (max-width: 768px) {
+            display: grid;
+            grid-template-columns: 1fr;
+            h1 {
+                grid-column: span 1;
+            }
+        }
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px 45px;
+        
+        @media (max-width: 992px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__item {
+        box-shadow: 18px 18px 36px 0 rgba(211, 209, 216, 0.25);
+        border-radius: 18px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__img {
+        width: 100%;
+        height: 165px;
+        object-fit: cover;
+        border-radius: 18px;
+    }
+
+    &__price {
+        padding: 3px 10px 2px 17px;
+        border-radius: 121px;
+        background: #fff;
+        box-shadow: 0 7px 28px 0 rgba(254, 114, 76, 0.2);
+        position: absolute;
+        top: 12px;
+        left: 13px;
+        font-size: 20px;
+        color: #111719;
+
+        span {
+            color: #fe724c;
+        }
+    }
+
+    &__btn {
+        background: #fe724c;
+        box-shadow: 0 8px 18px 0 rgba(254, 114, 76, 0.4);
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        cursor: pointer;
+    }
+
+    &__wrapper {
+        padding: 0 13px 15px 13px;
+    }
+
+    &__rating {
+        box-shadow: 0 6px 24px 0 rgba(254, 114, 76, 0.2);
+        background: #fff;
+        border-radius: 136px;
+        width: max-content;
+        padding: 6px 9px;
+        display: flex;
+        gap: 4px;
+        font-weight: 600;
+        font-size: 12px;
+        margin-top: -15px;
+    }
+
+    &__name {
+        font-weight: 600;
+        font-size: 18px;
+        margin-bottom: 3px;
+        margin-top: 5px;
+    }
+
+    &__desc {
+        font-size: 14px;
+        color: #5b5b5e;
+    }
+}
